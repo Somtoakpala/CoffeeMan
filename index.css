@@ -1,0 +1,75 @@
+*{
+color: beige !important;
+
+}
+
+body{
+background-color: black;
+
+}
+.navbar{
+
+    background-color: black !important;
+}
+
+.hero{
+height: 90vh;
+
+}
+
+.hero img{
+object-fit: cover;
+object-position: center;
+height: 90vh;
+
+}
+
+.carousel-caption h5{
+font-size: 12vw;
+text-transform: uppercase;
+text-align: center;
+}
+
+.carousel-caption{
+justify-self: center;
+top: 2vh;
+overflow-wrap: break-word;
+}
+
+section{
+margin-top: 20px;
+
+}
+
+.card img{
+width: 18rem !important;
+object-fit: cover;
+object-position: center;
+}
+
+.card{
+padding: 0px;
+ margin-left: 4px;
+ margin-right: 4px;
+ height: 563.2px;
+}
+.card-title{
+    color:rgb(154, 79, 9) !important;
+}
+
+.card-text{
+color: black !important;
+
+}
+.img-div{
+    background-color: brown;
+height: 372px;
+object-fit: cover;
+object-position: center;
+overflow: hidden;
+border-radius: 6px;
+}
+.alert div{
+color:black !important;
+
+}

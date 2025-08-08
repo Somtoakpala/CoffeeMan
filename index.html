@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+   
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"  integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+
+     <link  href="./index.css" rel="stylesheet">
+
+     <title>Coffee Man</title>
+</head>
+<body>
+
+    <!-- Navbar beginning -->
+     
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Coffee-MAN</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Contact</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Service
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Web Development</a></li>
+            <li><a class="dropdown-item" href="#">Building</a></li>
+            <!-- <li><hr class="dropdown-divider"></li> -->
+            <li><a class="dropdown-item" href="#">Selling</a></li>
+          </ul>
+        </li>
+        <!-- <li class="nav-item">
+          <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+        </li> -->
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<!-- End of Navbar  -->
+    
+<!-- Hero Section Beginning -->
+
+<main class="container-fluid">
+
+    <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner hero">
+    <div class="carousel-item active ">
+      <img src="./images/background1.jpg" class="d-block w-100" alt="...">
+       <div class="carousel-caption d-md-block">
+        <h5>Brewed to perfection</h5>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="./images/background2.jpg" class="d-block w-100" alt="...">
+      <div class="carousel-caption  d-md-block">
+        <h5>But first, coffee</h5>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="./images/background3.jpg" class="d-block w-100" alt="...">
+      <div class="carousel-caption  d-md-block">
+        <h5>Fueled by coffee.</h5>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+</main>
+
+<!-- beginning of Card display -->
+
+<section>
+<h1 class="text-center mb-4">HOT PICK</h1>
+<div class="container text-center">
+  <div class="row">
+    <div class="col-3 mx-0.8">
+<div class="card" style="width: 18rem;">
+    <div class="img-div">
+<img src="./images/coffee1.jpeg" class="card-img-top" alt="...">
+
+    </div>
+  
+  <div class="card-body">
+    <h5 class="card-title">Brewed Awakening</h5>
+    <p class="card-text">A clever play on "rude awakening," celebrating coffee as the best way to start the day.</p>
+    <div id="liveAlertPlaceholder1" class="alert-div"></div>
+    <a href="#" class="btn btn-primary" id="btn-1">Add to Cart</a>
+  </div>
+</div>
+
+    </div>
+    <div class="col-3 mx-0.8">
+<div class="card" style="width: 18rem;">
+    <div class="img-div">
+<img src="./images/coffee2.jpeg" class="card-img-top" alt="...">
+        
+    </div>
+  
+  <div class="card-body">
+    <h5 class="card-title">The Daily Grind </h5>
+    <p class="card-text">A double meaning, referring to both coffee grinding and everyday life.</p>
+    <div id="liveAlertPlaceholder2" class="alert-div"></div>
+    <a href="#" class="btn btn-primary" id="btn-2">Add to Cart</a>
+  </div>
+</div>
+
+    </div>
+    <div class="col-3 mx-0.8" >
+<div class="card" style="width: 18rem;">
+<div class="img-div">
+ <img src="./images/coffee3.jpeg" class="card-img-top" alt="...">
+
+</div>
+
+ 
+  <div class="card-body">
+    <h5 class="card-title">Caffeine Chronicles</h5>
+    <p class="card-text">Stories, tips, and adventures centered around coffee.</p>
+    <div id="liveAlertPlaceholder3" class="alert-div"></div>
+    <a href="#" class="btn btn-primary" id="btn-3">Add to Cart</a>
+  </div>
+</div>
+
+    </div>
+    <div class="col-3 mx-0.8">
+<div class="card" style="width: 18rem;">
+<div class="img-div">
+<img src="./images/coffee4.jpg" class="card-img-top" alt="...">
+
+</div>
+
+  
+  <div class="card-body">
+    <h5 class="card-title">From Bean to Bliss</h5>
+    <p class="card-text">The journey of coffee from raw beans to a delicious cup.</p>
+    <div id="liveAlertPlaceholder4" class="alert-div"></div>
+    <a href="#" class="btn btn-primary" id="btn-4">Add to Cart</a>
+  </div>
+</div>
+
+    </div>
+   
+    
+  
+   
+  </div>
+ 
+</div>
+
+
+
+
+</section>
+
+    
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+
+<script>
+/* script for alert  */
+const button1 = document.getElementById('btn-1')
+const button2 = document.getElementById('btn-2')
+const button3 = document.getElementById('btn-3')
+const button4 = document.getElementById('btn-4')
+button1.onclick = function(){
+ alert("liveAlertPlaceholder1")
+}
+button2.onclick = function(){
+ alert("liveAlertPlaceholder2")
+}
+button3.onclick = function(){
+ alert("liveAlertPlaceholder3")
+}
+button4.onclick = function(){
+ alert("liveAlertPlaceholder4")
+}
+
+
+/* Function for the alert */
+function alert(placeholder){
+
+const alertPlaceholder = document.getElementById(placeholder)
+  const appendAlert = (message, type) => {
+  const wrapper = document.createElement('div')
+  wrapper.innerHTML = [
+    `<div class="alert alert-${type} alert-dismissible" role="alert">`,
+    `   <div>${message}</div>`,
+    '   <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>',
+    '</div>'
+  ].join('')
+
+  alertPlaceholder.append(wrapper)
+}
+appendAlert('Added to Cart!', 'warning')  
+
+}
+
+
+
+
+
+
+
+
+</script>
+</body>
+</html>
